@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.16.0] - 2026-11-30
+
+- **Wider sidebar:** the folder list can now be dragged up to 480 px wide. (Suite kit 0.16.0.)
+
 ## [0.15.1] - 2026-11-16
 
 - **Lists and menus open right under their box** when you chose an interface size other than 100% on GNOME (kit 0.15.1).
