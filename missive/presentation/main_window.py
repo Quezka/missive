@@ -339,7 +339,7 @@ class MainWindow(QMainWindow):
         # ---- sidebar
         self.sidebar = QFrame(objectName="sidebar")
         self.sidebar.setMinimumWidth(200)
-        self.sidebar.setMaximumWidth(300)
+        self.sidebar.setMaximumWidth(480)  # user drags it wider (folder names)
         brand = QHBoxLayout()
         brand.setContentsMargins(6, 0, 0, 0)
         self.brand_icon = QLabel()
