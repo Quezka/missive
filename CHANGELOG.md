@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.17.0] - 2026-12-04
+
+- **Missive is now written in Rust.** Your accounts, mail and passwords carry over: it opens the same mail database and reads the passwords Missive saved in your system keyring.
+- Same safety rules: reading never marks, moves or deletes mail; remote pictures stay blocked until you load them, and only from the public internet.
+- Reading, search, replies, forwarding, undo-send, Google and Microsoft sign-in are all there.
+- Updates now come through Quay.
+
 ## [0.16.1] - 2026-11-30
 
 - **Start-up screen:** a card in the app's colour with its icon, version and progress shows while it opens, like Quire's. (Suite kit 0.17.0.)

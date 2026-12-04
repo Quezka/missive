@@ -2,6 +2,9 @@
 
 A calm, fast, private mail client in the style of the Quire suite (Quire, Ligature, Gantry…).
 
+Since 0.17 the app is written in Rust in [suite-rs](https://github.com/Quezka/suite-rs) (`crates/missive`); this
+repository holds its packaging and releases, and the Python version (frozen at 0.16) in `missive/`.
+
 **Status: 0.5.** It reads mail from IMAP accounts (without changing anything on the server) and from a built-in
 demo mailbox, and it can write: new message, reply, reply to all, forward, with a few seconds to undo after Send.
 It does not delete, move or mark mail on a server.
