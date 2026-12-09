@@ -9,10 +9,21 @@ repository holds its packaging and releases, and the Python version (frozen at 0
 demo mailbox, and it can write: new message, reply, reply to all, forward, with a few seconds to undo after Send.
 It does not delete, move or mark mail on a server.
 
-```bash
-python -m venv .venv && .venv/bin/pip install -r requirements.txt
-.venv/bin/missive --demo      # made-up mail, in memory: no server, nothing saved
+## Run from source
+
+Missive is written in Rust. The code lives in [suite-rs](https://github.com/Quezka/suite-rs) (`crates/missive`), with the
+rest of the suite; this repository holds the release builds, which CI makes from the suite-rs commit in
+`suite-rs.ref`, and the frozen Python version in `missive/`, kept only as the reference for file compatibility.
+
+```sh
+git clone https://github.com/Quezka/suite-rs && cd suite-rs
+cargo run --release -p missive -- --demo
+cargo test -p missive
 ```
+
+Releases (Linux `.deb`, Windows setup) are on the [releases page](https://github.com/Quezka/missive/releases), or
+install and update Missive with Quay.
+
 
 ## What it does now
 

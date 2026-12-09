@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.17.1] - 2026-12-09
+
+- **One look everywhere:** buttons, dropdowns, list rows and toolbar buttons now look and respond the same in every suite app: a soft highlight under the pointer, a press effect, and a clear ring around whatever has the keyboard focus. Dropdowns open the suite's own menu instead of the plain one.
+
 ## [0.17.0] - 2026-12-04
 
 - **Missive is now written in Rust.** Your accounts, mail and passwords carry over: it opens the same mail database and reads the passwords Missive saved in your system keyring.
