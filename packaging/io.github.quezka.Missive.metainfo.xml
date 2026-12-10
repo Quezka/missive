@@ -41,6 +41,7 @@
 
   <!-- Newest first. Every released version needs an entry. -->
   <releases>
+    <release version="0.17.2" date="2026-12-10"/>
     <release version="0.17.1" date="2026-12-09"/>
     <release version="0.17.0" date="2026-12-04">
       <description><p>Missive is now written in Rust: same accounts, same mail.</p></description>
